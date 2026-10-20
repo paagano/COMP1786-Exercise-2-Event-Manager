@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================================================= -->
+    <!-- APPLICATION INFORMATION                                   -->
+    <!-- ========================================================= -->
+
+    <string name="app_name">EventManager</string>
+    <string name="dashboard_title">EVENT MANAGER</string>
+    <string name="student_identification">By Philip Agano - Banner ID: 1461592.</string>
+    <string name="dashboard_description">Conveniently organise your events in one place.</string>
+
+
+    <!-- ========================================================= -->
+    <!-- DASHBOARD SUMMARY                                         -->
+    <!-- ========================================================= -->
+
+    <string name="total_events_label">TOTAL EVENTS</string>
+    <string name="event_count_zero">No events have been added yet.</string>
+    <string name="event_count_one">1 event added.</string>
+    <string name="event_count_multiple">%1$d events added.</string>
+
+    <string name="add_event_button">＋  Add Event</string>
+    <string name="your_events_heading">Your Events</string>
+
+
+    <!-- ========================================================= -->
+    <!-- EMPTY STATE                                               -->
+    <!-- ========================================================= -->
+
+    <string name="calendar_icon_description">Calendar icon</string>
+    <string name="empty_state_title">No events yet</string>
+    <string name="empty_state_message">Tap Add Event to create your first event.</string>
+
+
+    <!-- ========================================================= -->
+    <!-- ADD EVENT FORM                                            -->
+    <!-- ========================================================= -->
+
+    <string name="add_event_title">ADD NEW EVENT</string>
+    <string name="add_event_description">Enter the details below to create an event.</string>
+
+    <string name="event_name_label">Event Name *</string>
+    <string name="event_name_hint">e.g. Annual Technology Conference</string>
+
+    <string name="event_date_label">Event Date *</string>
+    <string name="event_date_hint">Select event date</string>
+
+    <string name="event_location_label">Event Location *</string>
+    <string name="event_location_hint">e.g. Nairobi</string>
+
+    <string name="event_organiser_label">Event Organiser *</string>
+    <string name="event_organiser_hint">e.g. Events Committee</string>
+
+    <string name="event_type_label">Event Type *</string>
+
+    <string name="save_event_button">Save Event</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="required_fields_note">Fields marked with * are required.</string>
+
+
+    <!-- ========================================================= -->
+    <!-- EVENT CATEGORIES                                          -->
+    <!-- ========================================================= -->
+
+    <string-array name="event_types">
+        <item>@string/select_event_type</item>
+        <item>@string/event_type_conference</item>
+        <item>@string/event_type_workshop</item>
+        <item>@string/event_type_seminar</item>
+        <item>@string/event_type_social</item>
+        <item>@string/event_type_other</item>
+    </string-array>
+
+    <string name="select_event_type">Select event type</string>
+    <string name="event_type_conference">Conference</string>
+    <string name="event_type_workshop">Workshop</string>
+    <string name="event_type_seminar">Seminar</string>
+    <string name="event_type_social">Social</string>
+    <string name="event_type_other">Other</string>
+
+
+    <!-- ========================================================= -->
+    <!-- VALIDATION MESSAGES                                       -->
+    <!-- ========================================================= -->
+
+    <string name="error_event_name_required">Please enter the event name.</string>
+    <string name="error_event_date_required">Please select the event date.</string>
+    <string name="error_event_location_required">Please enter the event location.</string>
+    <string name="error_event_organiser_required">Please enter the event organiser.</string>
+    <string name="error_event_type_required">Please select an event type.</string>
+    <string name="error_event_type_invalid">Please select a valid event type.</string>
+    <string name="error_event_details_unavailable">Unable to load the event details.</string>
+
+
+    <!-- ========================================================= -->
+    <!-- EVENT CARD LABELS                                         -->
+    <!-- ========================================================= -->
+
+    <string name="event_card_type">Event type: %1$s</string>
+    <string name="event_card_date">Date: %1$s</string>
+    <string name="event_card_location">Location: %1$s</string>
+    <string name="event_card_organiser">Organiser: %1$s</string>
+
+    <string name="delete_event_action">Delete</string>
+    <string name="delete_event_content_description">Delete event: %1$s</string>
+
+
+    <!-- ========================================================= -->
+    <!-- DELETE CONFIRMATION                                       -->
+    <!-- ========================================================= -->
+
+    <string name="delete_confirmation_title">Delete Event?</string>
+    <string name="delete_confirmation_message">Are you sure you want to delete "%1$s"?\n\nThis action cannot be undone.</string>
+    <string name="delete_confirmation_action">Delete</string>
+
+    <string name="event_deleted_successfully">Event deleted successfully.</string>
+    <string name="event_added_successfully">Event added successfully.</string>
+    <string name="event_not_found">This event could not be found.</string>
+
+
+    <!-- ========================================================= -->
+    <!-- FORMATTED DATE                                            -->
+    <!-- ========================================================= -->
+
+    <!-- Used with the selected day, month and year in AddEventActivity. -->
+    <string name="date_format">%1$02d/%2$02d/%3$04d</string>
+
+</resources>
